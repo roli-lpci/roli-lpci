@@ -50,7 +50,7 @@ Engineering and technical documentation accepted by external projects, plus repo
 
 Working integrations accepted upstream, and independent developers building on our tools and ideas.
 
-- **LintLang in other workflows:** [Character.AI Larch CI](https://github.com/character-ai/larch/blob/ef7ee4b7f946f29fa51981f5422a1a93e83c79a7/.github/workflows/requirements-agent-linters.txt) and [independent Gentoo Haven packaging](https://github.com/thehaven/haven-overlay/tree/fbed4463d4e213a3bce98babbfc72ef78722d255/dev-util/lintlang).
+- **LintLang in other workflows:** [Larch’s original CI integration](https://github.com/character-ai/larch/pull/7960), [the scan command in Larch v58](https://github.com/zhupanov/larch/blob/887a7b9876facf17401e8dc8c1b7686300425aac/.github/workflows/ci.yaml#L346-L347) and [independent Gentoo Haven packaging](https://github.com/thehaven/haven-overlay/tree/fbed4463d4e213a3bce98babbfc72ef78722d255/dev-util/lintlang).
 - **Little Canary in other projects:** [Orbit's agent adapter](https://github.com/samvitgersappa/Orbit/pull/1) and [Preflight's independently adapted inspection techniques](https://github.com/DavidMChan/preflight/commit/186ce43c1ce122aba82c1904e777517834d1bc90).
 - **zer0dex-inspired memory architecture:** [AllSource's independent implementation](https://github.com/all-source-os/all-source/blob/5d5cd154a165ee3bc1c1d95c47559f0be22ccf78/apps/web/content/from-zerodex-to-allsource.mdx).
 

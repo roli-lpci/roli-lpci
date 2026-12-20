@@ -1,11 +1,10 @@
 # Roli Bosch
 
-**Founder of [Hermes Labs](https://hermes-labs.ai), an AI reliability engineering lab
-building tools, research, and autonomous infrastructure for agents and LLM systems.**
+**I founded [Hermes Labs](https://hermes-labs.ai) to study why AI agents fail and build tools to catch those failures.**
 
-I work on the operational language layer of AI systems: instructions, tool interfaces,
-retrieval, memory, prompt injection, runtime policy, evaluation, and the evidence needed
-to reconstruct what an agent actually did.
+An agent can look like it ignored an instruction it never received. In [Microsoft Semantic Kernel](https://github.com/microsoft/semantic-kernel/pull/13610), shortening a chat could silently remove the system prompt. I ported the fix to Python.
+
+I also contributed fixes for [Claude tool binding in LangChain](https://github.com/langchain-ai/langchain/pull/35544) and [empty evaluation sets in DSPy](https://github.com/stanfordnlp/dspy/pull/9978).
 
 **Start here:** [Hermes Labs](https://hermes-labs.ai) · [GitHub org](https://github.com/hermes-labs-ai) · [LintLang](https://github.com/hermes-labs-ai/lintlang) · [Research](https://hermes-labs.ai/research) · [Contribution ledger](https://hermes-labs.ai/open-source/contributions)
 
